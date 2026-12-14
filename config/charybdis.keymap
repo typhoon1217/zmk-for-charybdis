@@ -22,51 +22,61 @@
         lb {
             bindings = <&kp LEFT_BRACKET>;
             key-positions = <20 19>;
+            layers = <0>;
         };
 
         rb {
             bindings = <&kp RIGHT_BRACKET>;
             key-positions = <21 20>;
+            layers = <0>;
         };
 
         caps {
             bindings = <&kp CAPS>;
             key-positions = <25 24>;
+            layers = <0>;
         };
 
         less {
             bindings = <&kp LESS_THAN>;
             key-positions = <44 43>;
+            layers = <0>;
         };
 
         equal {
             bindings = <&kp EQUAL>;
             key-positions = <45 44>;
+            layers = <0>;
         };
 
         more {
             bindings = <&kp GREATER_THAN>;
             key-positions = <47 46>;
+            layers = <0>;
         };
 
         grav {
             bindings = <&kp GRAVE>;
             key-positions = <13 14>;
+            layers = <0>;
         };
 
         minus {
             bindings = <&kp MINUS>;
             key-positions = <45 46>;
+            layers = <0>;
         };
 
         lbk {
             bindings = <&kp LEFT_PARENTHESIS>;
             key-positions = <16 15>;
+            layers = <0>;
         };
 
         rbk {
             bindings = <&kp RIGHT_PARENTHESIS>;
             key-positions = <17 16>;
+            layers = <0>;
         };
     };
 
@@ -79,7 +89,7 @@
 &kp GRAVE  &kp Q           &kp W        &kp E      &kp R      &kp T               &kp Y             &kp U        &kp I      &kp O        &kp P        &kp BACKSLASH
 &kp LSHFT  &mt LEFT_ALT A  &mt LCTRL S  &lt 2 D    &lt 1 F    &mt LEFT_SHIFT G    &mt LEFT_SHIFT H  &lt 1 J      &lt 2 K    &mt LCTRL L  &lt 3 SEMI   &mt RIGHT_SHIFT SQT
 &kp TAB    &kp Z           &kp X        &kp C      &kp V      &kp B               &kp N             &kp M        &kp COMMA  &kp DOT      &lt 4 SLASH  &kp LANG_HANGEUL
-                                        &lt 1 ESC  &kp SPACE  &kp LEFT_GUI        &kp BACKSPACE     &lt 2 ENTER
+                                        &lt 1 ESC  &kp SPACE  &kp LCTRL         &kp BACKSPACE     &mt LEFT_GUI ENTER
                                                    &trans     &trans              &trans
             >;
 
@@ -128,7 +138,7 @@
         media {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans    &trans                &trans                &trans            &trans              &trans        &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &bt BT_SEL 0          &bt BT_SEL 1          &bt BT_SEL 2      &bt BT_SEL 3        &bt BT_SEL 3  &bt BT_SEL 4
+&trans  &trans  &trans  &trans  &trans  &trans    &bt BT_SEL 0          &bt BT_SEL 1          &bt BT_SEL 2      &bt BT_SEL 3        &bt BT_SEL 4  &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &kp C_VOLUME_UP       &kp C_PREVIOUS        &kp C_MUTE        &kp C_NEXT          &trans        &bt BT_CLR
 &trans  &trans  &trans  &trans  &trans  &trans    &kp C_VOL_DN          &kp C_REWIND          &kp C_PLAY_PAUSE  &kp C_FAST_FORWARD  &trans        &trans
                         &trans  &trans  &trans    &kp C_BRIGHTNESS_DEC  &kp C_BRIGHTNESS_INC
